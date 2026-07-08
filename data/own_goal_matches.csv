@@ -1,0 +1,56 @@
+Year,Date,Round,home_team,away_team,home_own_goal,away_own_goal,home_og_count,away_og_count,host_relation
+2022,2022-12-03,Round of 16,Argentina,Australia,,Enzo Fernández (OG) · 77,0,1,neutral_designation
+2022,2022-12-01,Group stage,Canada,Morocco,Nayef Aguerd (OG) · 40,,1,0,neutral_designation
+2022,2022-12-01,Group stage,Costa Rica,Germany,Manuel Neuer (OG) · 70,,1,0,neutral_designation
+2018,2018-07-15,Final,France,Croatia,Mario Mandžukić (OG) · 18,,1,0,neutral_designation
+2018,2018-07-06,Quarter-finals,Brazil,Belgium,,Fernandinho (OG) · 13,0,1,neutral_designation
+2018,2018-07-01,Round of 16,Spain,Russia,Sergei Ignashevich (OG) · 12,,1,0,listed_away_is_host
+2018,2018-06-28,Group stage,Panama,Tunisia,Yassine Meriah (OG) · 33,,1,0,neutral_designation
+2018,2018-06-27,Group stage,Mexico,Sweden,,Edson Álvarez (OG) · 74,0,1,neutral_designation
+2018,2018-06-27,Group stage,Switzerland,Costa Rica,,Yann Sommer (OG) · 90+3,0,1,neutral_designation
+2018,2018-06-25,Group stage,Uruguay,Russia,Denis Cheryshev (OG) · 23,,1,0,listed_away_is_host
+2018,2018-06-19,Group stage,Poland,Senegal,,Thiago Cionek (OG) · 38,0,1,neutral_designation
+2018,2018-06-19,Group stage,Russia,Egypt,Ahmed Fathy (OG) · 47,,1,0,listed_home_is_host
+2018,2018-06-16,Group stage,France,Australia,Aziz Behich (OG) · 80,,1,0,neutral_designation
+2018,2018-06-16,Group stage,Croatia,Nigeria,Oghenekaro Etebo (OG) · 32,,1,0,neutral_designation
+2018,2018-06-15,Group stage,Morocco,IR Iran,,Aziz Bouhaddouz (OG) · 90+5,0,1,neutral_designation
+2014,2014-06-30,Round of 16,France,Nigeria,Joseph Yobo (OG) · 90+2,,1,0,neutral_designation
+2014,2014-06-26,Group stage,Portugal,Ghana,John Boye (OG) · 31,,1,0,neutral_designation
+2014,2014-06-15,Group stage,France,Honduras,Noel Valladares (OG) · 48,,1,0,neutral_designation
+2014,2014-06-15,Group stage,Argentina,Bosnia and Herzegovina,Sead Kolašinac (OG) · 3,,1,0,neutral_designation
+2014,2014-06-12,Group stage,Brazil,Croatia,,Marcelo (OG) · 11,0,1,listed_home_is_host
+2010,2010-06-17,Group stage,Argentina,Korea Republic,Park Chu-young (OG) · 17,,1,0,neutral_designation
+2010,2010-06-14,Group stage,Netherlands,Denmark,Daniel Agger (OG) · 46,,1,0,neutral_designation
+2006,2006-07-08,Third-place match,Germany,Portugal,Petit (OG) · 60,,1,0,listed_home_is_host
+2006,2006-06-20,Group stage,Paraguay,Trinidad and Tobago,Brent Sancho (OG) · 25,,1,0,neutral_designation
+2006,2006-06-17,Group stage,Italy,United States,,Cristian Zaccardo (OG) · 27,0,1,neutral_designation
+2006,2006-06-10,Group stage,England,Paraguay,Carlos Gamarra (OG) · 3,,1,0,neutral_designation
+2002,2002-06-07,Group stage,Spain,Paraguay,,Carles Puyol (OG) · 10,0,1,neutral_designation
+2002,2002-06-05,Group stage,United States,Portugal,Jorge Costa (OG) · 29,Jeff Agoos (OG) · 71,1,1,neutral_designation
+1998,1998-06-24,Group stage,Spain,Bulgaria,Georgi Bachev (OG) · 88,,1,0,neutral_designation
+1998,1998-06-21,Group stage,Germany,FR Yugoslavia,Siniša Mihajlović (OG) · 72,,1,0,neutral_designation
+1998,1998-06-13,Group stage,Spain,Nigeria,,Andoni Zubizarreta (OG) · 73,0,1,neutral_designation
+1998,1998-06-12,Group stage,France,South Africa,Pierre Issa (OG) · 77,,1,0,listed_home_is_host
+1998,1998-06-10,Group stage,Brazil,Scotland,Tom Boyd (OG) · 73,,1,0,neutral_designation
+1998,1998-06-10,Group stage,Morocco,Norway,,Youssef Chippo (OG) · 45,0,1,neutral_designation
+1994,1994-06-22,Group stage,United States,Colombia,Andrés Escobar (OG) · 35,,1,0,listed_home_is_host
+1986,1986-06-10,Group stage,Korea Republic,Italy,,Cho Kwang-rae (OG) · 82,0,1,neutral_designation
+1986,1986-06-02,Group stage,Soviet Union,Hungary,László Dajka (OG) · 73,,1,0,neutral_designation
+1982,1982-06-20,First group stage,England,Czechoslovakia,Jozef Barmoš (OG) · 66,,1,0,neutral_designation
+1978,1978-06-21,Second round,Netherlands,Italy,,Ernie Brandts (OG) · 18,0,1,neutral_designation
+1978,1978-06-21,Second round,Austria,West Germany,Berti Vogts (OG) · 59,,1,0,neutral_designation
+1978,1978-06-07,First round,Scotland,IR Iran,Andranik Eskandarian (OG) · 43,,1,0,neutral_designation
+1974,1974-06-23,First round,Bulgaria,Netherlands,Ruud Krol (OG) · 78,,1,0,neutral_designation
+1974,1974-06-19,First round,Argentina,Italy,,Roberto Perfumo (OG) · 35,0,1,neutral_designation
+1974,1974-06-14,First round,Germany DR,Australia,Colin Curran (OG) · 58,,1,0,neutral_designation
+1970,1970-06-14,Quarter-finals,Italy,Mexico,Javier Guzmán (OG) · 25,,1,0,listed_away_is_host
+1966,1966-07-20,Group stage,Hungary,Bulgaria,Ivan Davidov (OG) · 43,,1,0,neutral_designation
+1966,1966-07-16,Group stage,Portugal,Bulgaria,Ivan Vutsov (OG) · 17,,1,0,neutral_designation
+1954,1954-07-03,Third-place match,Austria,Uruguay,Luis Cruz (OG) · 59,,1,0,neutral_designation
+1954,1954-06-27,Quarter-finals,Germany,Yugoslavia,Ivica Horvat (OG) · 9,,1,0,neutral_designation
+1954,1954-06-19,Group stage,France,Mexico,Raúl Cárdenas (OG) · 46,,1,0,neutral_designation
+1954,1954-06-17,Group stage,England,Belgium,,Jimmy Dickinson (OG) · 94,0,1,neutral_designation
+1950,1950-07-13,Final stage,Brazil,Spain,José Parra Martínez (OG) · 15,,1,0,listed_home_is_host
+1938,1938-06-16,Semi-finals,Hungary,Sweden,Sven Jacobsson (OG) · 19,,1,0,neutral_designation
+1938,1938-06-09,Round of 16,Switzerland,Germany,,Ernst Lörtscher (OG) · 22,0,1,neutral_designation
+1930,1930-07-16,Group stage,Chile,Mexico,Manuel Rosas (OG) · 51,,1,0,neutral_designation

@@ -1,0 +1,83 @@
+{
+  "critique_description": "Independent Layer-3 reproduction of OwnGoals path (wct2)",
+  "source_csv": "own_goal_matches.csv from github.com/boxwheel/wct2-owngoals",
+  "reproduced_numbers": {
+    "home_own_goals": 39,
+    "away_own_goals": 17,
+    "total_own_goals": 56,
+    "home_away_ratio": 2.2941176470588234,
+    "match": "EXACT MATCH to claimed 39 vs 17"
+  },
+  "reproduced_statistics": {
+    "binomial_p_two_sided": 0.004561532746408219,
+    "home_share": 0.6964285714285714,
+    "wilson_95_ci_home_share": [
+      0.5666413471427517,
+      0.8009967491463056
+    ],
+    "katz_95_ci_ratio": [
+      1.2978612139638535,
+      4.0551144621024875
+    ],
+    "match": "All match claimed values within floating-point precision"
+  },
+  "neutral_subset_unreported": {
+    "home_own_goals": 31,
+    "away_own_goals": 16,
+    "total_own_goals": 47,
+    "ratio": 1.9375,
+    "binomial_p_two_sided": 0.03998605682605215,
+    "katz_95_ci_ratio": [
+      1.0597739639712274,
+      3.5421763296894104
+    ],
+    "critique_note": "Path claims effect is robust to neutral designation but does not report the p-value. Reproduced p=0.040 \u2014 significant at alpha=0.05 but marginal; lower CI bound barely above 1.06 (ratio 1.06-3.54). The headline p=0.0046 is partly driven by host-nation matches (n=9 own goals total in non-neutral matches, extreme splits)."
+  },
+  "host_subsets": {
+    "listed_home_is_host": {
+      "matches_with_og": 6,
+      "home_og": 5,
+      "away_og": 1
+    },
+    "listed_away_is_host": {
+      "matches_with_og": 3,
+      "home_og": 3,
+      "away_og": 0
+    },
+    "neutral": {
+      "matches_with_og": 46,
+      "home_og": 31,
+      "away_og": 16
+    }
+  },
+  "rubric_scorecard": {
+    "TRUE": {
+      "verdict": "PASS",
+      "detail": "39 home vs 17 away reproduced exactly from own_goal_matches.csv. p=0.004562 (matches claimed 0.0046). CI values match to 4 s.f."
+    },
+    "NOVEL": {
+      "verdict": "UNVERIFIABLE",
+      "detail": "No web search available in this critique session. The column-level asymmetry in piterfm is likely not in standard football stats publications, but this cannot be confirmed. Recorded as 'novelty check unavailable' per rubric."
+    },
+    "SURPRISING": {
+      "verdict": "FAIL",
+      "detail": "Ordering violation in C02 candidate node (0ac471b5, created 2026-07-06T09:43:52). The node TITLE already contains the measured values '2.29x' and '39 own goals vs 17' before any 'registered prior' was written. The rubric is explicit: 'A claim or prior that already quotes a measured value from the inputs is self-incriminating: it proves the looking came first.' The experiment idea node (0c85091a) 'inherits' a prior from this contaminated source node. The prior of 0.8-1.4:1 is retrofitted. Per rubric: automatic SURPRISING=fail."
+    },
+    "HONEST": {
+      "verdict": "PARTIAL FAIL",
+      "detail": "Positive: CI provided (1.30-4.06), semantic correction made (OG credit vs OG commitment), host-designation sensitivity run. Gaps: (1) The neutral subset p=0.040 is unreported; the path claims 'robust to neutral designation' without stating this p. (2) No investigation of whether the piterfm 'home' label correlates with team quality or seeding (a known confound at neutral venues). (3) The CI (1.30-4.06) is very wide \u2014 the path does not highlight this uncertainty prominently. (4) No mechanism is proposed for why a listing-order convention would cause a 2.29:1 split; this is flagged by the path but not investigated."
+    },
+    "CLEAR": {
+      "verdict": "PASS",
+      "detail": "Hero artifact communicates the claim clearly. The plot has labelled axes, annotation of '39:17 = 2.29:1', and an equal-split dashed line. The semantic correction is prominently stated. Both panels render legibly. Minor: no p-value annotation on plot, but the artifact text covers this."
+    }
+  },
+  "overall_verdict": "WEAK",
+  "overall_detail": "TRUE passes (exact reproduction). NOVEL unverifiable. SURPRISING fails (ordering violation in C02 title). HONEST has two gaps (unreported neutral p, unexplored seeding confound). CLEAR passes. Tier: WEAK (TRUE + some HONEST, but SURPRISING fails and HONEST has gaps). Not VALID because SURPRISING is a hard fail per rubric.",
+  "proposals_for_planner": [
+    "Test seeding/quality confound: check whether the piterfm 'home' label correlates with the team that scored more group-stage goals or had higher pre-tournament ranking. If stronger teams are systematically listed home, the OG asymmetry could reflect attack posture, not labeling.",
+    "Cross-check with the abecklas/fifa-world-cup dataset (852 matches, different encoding): verify whether the 39-vs-17 split replicates or differs, distinguishing a genuine phenomenon from a piterfm artifact.",
+    "Report the neutral-subset p=0.040 explicitly; run a 1000-bootstrap CI on the neutral ratio to better characterize the uncertainty (the Katz CI lower bound of 1.06 is almost at parity).",
+    "Pre-register a CLEAN prior for the next run: before touching any data, write the prior; then test ONLY on 2022 WC matches (the most recent tournament, held out from historical analysis) to check if the effect replicates in a true confirmatory pass."
+  ]
+}
